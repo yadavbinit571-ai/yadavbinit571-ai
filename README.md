@@ -52,7 +52,7 @@ I am currently learning and will start uploading projects as I grow and gain mor
 
 ## 🌐 Connect With Me
 
-* 📧 Email: (add later)
+* 📧 Email: yadavbinit571@gmail.com
 * 💼 LinkedIn: (add later)
 
 ---
